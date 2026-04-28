@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  min-height: 100vh;
+  padding: 40px;
+  color: #333;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1e3c72;
+  font-size: 38px;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #666;
+  font-size: 16px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 18px;
+  font-weight: bold;
+  color: #222;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #dcdcdc;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: 0.3s;
+  background-color: #f8f9fc;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2a5298;
+  box-shadow: 0px 0px 10px rgba(42, 82, 152, 0.3);
+  background: white;
+}
+
+button {
+  border: none;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+form button {
+  width: 100%;
+  margin-top: 25px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+form button:hover {
+  opacity: 0.95;
+}
+
+.error {
+  color: #d62828;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.botones-documentos {
+  margin-top: 40px;
+  text-align: center;
+  background: #f8f9fc;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+.botones-documentos h2 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.botones-documentos button {
+  margin: 10px;
+  background: #198754;
+  color: white;
+  min-width: 260px;
+}
+
+.botones-documentos button:hover {
+  background: #157347;
+}
+
+.about {
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #eef3ff, #dce8ff);
+}
+
+.about h2 {
+  margin-bottom: 15px;
+  color: #1e3c72;
+}
+
+.about p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #777;
+  font-size: 14px;
+}
